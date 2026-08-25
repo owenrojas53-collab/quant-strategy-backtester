@@ -1,5 +1,7 @@
 # quant-strategy-backtester
 
+git clone https://github.com/owenrojas53-collab/quant-strategy-backtester.git
+
 A python framework for developing, backtesting, and evaluating and evaluating various portfolio allocation strategies. 
 
 My project implements several statistical regression and optimization models from first principles, including OLS regression, Ridge regression, Principal Component Analysis (PCA), and Markowitz mean-variance optimization.
@@ -23,3 +25,7 @@ In the end, despite the hope I got from results marred by look-ahead bias, each 
   - Annualized volatility
   - Sharpe 
   - Maximum drawdown
+
+## Architecture
+
+
